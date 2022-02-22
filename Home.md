@@ -10,4 +10,4 @@
 
 ## 2022/02/16(三)_第一次
 
-![image](https://user-images.githubusercontent.com/93891087/155053691-784feab0-22f4-4235-a8b9-90c82e662927.png)
+![CleanShot 2022-02-22 at 10 52 05](https://user-images.githubusercontent.com/35834182/155054372-07a2065a-7b4c-4a5c-809c-060614ee5bd8.jpg)
